@@ -24,7 +24,7 @@ rm /etc/netplan/50-cloud-init.yaml
 
 # Everything in /run/packer_backup should be restored.
 find /run/packer_backup
-cp --preserve -r /run/packer_backup/ /
+cp --preserve -r /run/packer_backup/. /
 rm -rf /run/packer_backup
 
 # We had to allow root to ssh for the image setup. Let's try to revert that.
